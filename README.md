@@ -22,9 +22,13 @@
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
 
-![Arduino](https://camo.githubusercontent.com/a722d20498d427034a404e997eae840a2870c118113ba8d7e15c3c6d7849af1d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d41726475696e6f2d3030393739443f7374796c653d666f722d7468652d6261646765266c6f676f3d41726475696e6f266c6f676f436f6c6f723d7768697465)
+ <!--![Arduino](https://camo.githubusercontent.com/a722d20498d427034a404e997eae840a2870c118113ba8d7e15c3c6d7849af1d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d41726475696e6f2d3030393739443f7374796c653d666f722d7468652d6261646765266c6f676f3d41726475696e6f266c6f676f436f6c6f723d7768697465)
 ![Raspberrypi](https://camo.githubusercontent.com/ab771b39bea78e26bedc47586d32989fd1f13827ce5ded630afe3d357a8c8418/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d52617370626572727950692d4335314134413f7374796c653d666f722d7468652d6261646765266c6f676f3d5261737062657272792d5069)
 ![Espresiff](https://camo.githubusercontent.com/4996510778a806062a23cab1a4cd977ee9d450a3ee9caee8558c64d2eb46ecfe/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f45535033322d4537333432433f7374796c653d666c61742d737175617265266c6f676f3d657370726573736966266c6f676f436f6c6f723d7768697465)
+-->
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![Espressif](https://img.shields.io/badge/Espressif-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 
 ### 🧰 &nbsp;Version Controll & Tools 
 
