@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/LuciaEstragon">
-    <img height="180em" width="300em" src="./output/github-profilemd-generater/nord_dark/langcompos.svg" alt="Top Languages"/>
+    <img height="200em" width="500em" src="./output/github-profilemd-generater/nord_dark/langcompos.svg" alt="Top Languages"/>
   </a>
 </p>
 
