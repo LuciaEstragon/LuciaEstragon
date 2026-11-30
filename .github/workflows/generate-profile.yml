@@ -1,0 +1,22 @@
+name: Generate profile cards
+on:
+  workflow_dispatch: # Permite activación manual
+  schedule:
+    - cron: '0 0 * * 1' # Se ejecuta automáticamente cada lunes a las 0:00
+
+permissions:
+  contents: write # Permite al robot enviar los archivos generados al repositorio
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: kwangsing3/github-profilemd-Generater@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.MY_GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }} # Utiliza automáticamente tu nombre de usuario
+          GITHUB_REPO_NAME: ${{ github.event.repository.name }}
+          THEME: 'all' # O especifica un tema, como 'nord_dark'
+          OUTPUT_DIR: 'output'
