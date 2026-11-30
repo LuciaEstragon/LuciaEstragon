@@ -14,6 +14,12 @@
   </a>
 </p>
 
+### ⚙️ GitHub Analytics
+
+<p align="center">
+  <!-- Ajusta la ruta según la estructura real de directorios generada, el tema podría ser nord_dark o all -->
+  <img height="180em" width="300em" src="./output/github-profilemd-generater/nord_dark/langcompos.svg" alt="Top Languages"/>
+</p>
 
 ### 🛠 &nbsp;Tech Stack
 
