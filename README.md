@@ -10,15 +10,8 @@
 
 <p align="center">
   <a href="https://github.com/LuciaEstragon">
-    <img height="180em" width="300em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=LuciaEstragon&layout=compact&langs_count=8&theme=algolia"/>
+    <img height="180em" width="300em" src="./output/github-profilemd-generater/nord_dark/langcompos.svg" alt="Top Languages"/>
   </a>
-</p>
-
-### ⚙️ GitHub Analytics
-
-<p align="center">
-  <!-- Ajusta la ruta según la estructura real de directorios generada, el tema podría ser nord_dark o all -->
-  <img height="180em" width="300em" src="./output/github-profilemd-generater/nord_dark/langcompos.svg" alt="Top Languages"/>
 </p>
 
 ### 🛠 &nbsp;Tech Stack
